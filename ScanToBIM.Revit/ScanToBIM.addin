@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Scan to BIM</Name>
+    <Assembly>C:\Users\theze\Desktop\CLAUDE\ScanToBIM\ScanToBIM.Revit\bin\Debug\ScanToBIM.Revit.dll</Assembly>
+    <AddInId>7F2C9A14-5B83-4D6E-9C1A-2E8F0B3D5A77</AddInId>
+    <FullClassName>ScanToBIM.Revit.App</FullClassName>
+    <VendorId>STBM</VendorId>
+    <VendorDescription>Scan to BIM — create Revit walls from a point cloud using RANSAC plane detection</VendorDescription>
+  </AddIn>
+</RevitAddIns>

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ScanToBIM.Core.Tests/ScanToBIM.Core.Tests.csproj" />
+  <Project Path="ScanToBIM.Core/ScanToBIM.Core.csproj" />
+  <Project Path="ScanToBIM.Revit/ScanToBIM.Revit.csproj" />
+</Solution>

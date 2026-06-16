@@ -1,0 +1,32 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+artifacts/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Point clouds & large scan data (never commit)
+*.rcp
+*.rcs
+*.e57
+*.las
+*.laz
+*.pts
+*.pcg
+
+# OS / misc
+Thumbs.db
+.DS_Store
+*.log
